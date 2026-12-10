@@ -1,15 +1,13 @@
 # inference-service — Service IA (FastAPI)
 
-**Statut : prêt (phase P5).**
-
-Reçoit une image et renvoie son embedding, calculé par le même code que celui qui a indexé le catalogue (`ml/stylelens/embeddings.py` : pad-to-square sur fond blanc, redimensionnement, normalisation ImageNet, CNN, normalisation L2). Un vecteur de requête et un vecteur du catalogue sont donc directement comparables.
+Reçoit une image et renvoie son embedding, calculé par le même code que celui qui a indexé le catalogue (`ml/stylelens` : redimensionnement sur fond blanc, encodeur choisi et normalisation). Pour la démo, `stylelens_dino_v2` associe DINOv2 Small préentraîné à un descripteur de couleur (416 dimensions au total). Un vecteur de requête et un vecteur du catalogue sont donc directement comparables.
 
 ## Endpoints
 
 | Méthode | Chemin | Rôle |
 |---------|--------|------|
 | `GET` | `/health` | état, modèle chargé (`model`, `fine_tuned`, `dim`, `image_size`, `device`) |
-| `POST` | `/embed` | image (multipart, champ `file`) → `{embedding, dim, model, fine_tuned, elapsed_ms}` |
+| `POST` | `/embed` | image (multipart, champ `file`) → `{embedding, dim, model, fine_tuned, elapsed_ms, colour_family}` |
 | `GET` | `/docs` | documentation OpenAPI interactive |
 
 Erreurs : `400` image illisible ou trop grande en pixels, `413` fichier trop lourd, `415` type non accepté, `422` champ `file` absent.
@@ -25,9 +23,9 @@ Traitement des photos utilisateur, avant le prétraitement du catalogue :
 | Variable | Défaut | Rôle |
 |----------|--------|------|
 | `MODEL_CHECKPOINT` | — | modèle fine-tuné (`ml/models/<backbone>-ft/model.pt`, P3) ; le service refuse de démarrer si le fichier manque |
-| `MODEL_NAME` | `resnet50` | backbone ImageNet si pas de checkpoint (`efficientnet_b0`, `mobilenet_v3_large`) |
+| `MODEL_NAME` | `resnet50` | profil sans checkpoint : choisir `stylelens_dino_v2` pour la démo ou un backbone ImageNet compatible |
 | `MODEL_PRETRAINED` | `true` | `false` : poids aléatoires (tests) |
-| `IMAGE_SIZE` | taille d'entraînement du checkpoint, sinon 224 | |
+| `IMAGE_SIZE` | dépend du modèle | 168 pour `stylelens_dino_v2` |
 | `DEVICE` | automatique | `cuda`, `mps` ou `cpu` |
 | `TORCH_THREADS` | PyTorch | threads CPU par inférence |
 | `MAX_UPLOAD_BYTES` | 10 Mio | |
@@ -53,4 +51,4 @@ python -m pytest                              # modèle à poids aléatoires, pa
 docker build -f inference-service/Dockerfile -t stylelens-inference .     # depuis la racine
 ```
 
-PyTorch CPU. Le dossier `ml/models` est monté en lecture seule sur `/models` par `docker-compose.yml`, les poids ImageNet téléchargés sont gardés dans un volume (`/cache/torch`).
+PyTorch CPU. Le dossier `ml/models` est monté en lecture seule sur `/models` par `docker-compose.yml`, les poids ImageNet téléchargés sont gardés dans un volume (`/cache/torch`). Le profil DINOv2 télécharge ses poids depuis Hugging Face au premier démarrage.

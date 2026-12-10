@@ -1,5 +1,6 @@
 # Environment
 .env
+.env.optimized
 
 # Python
 __pycache__/
@@ -32,3 +33,6 @@ dist/
 *.iml
 .DS_Store
 Thumbs.db
+
+.env.top1
+.env.expanded

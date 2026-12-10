@@ -1,0 +1,52 @@
+{
+  "gallery": 986,
+  "bonus": 0.02,
+  "development": {
+    "same_type_1": 78,
+    "queries": 93,
+    "returned": 465,
+    "same_type_5": 390,
+    "same_colour_type_1": 36,
+    "same_colour_family_type_1": 42,
+    "closed_queries": 24,
+    "closed_any_sandals": 0,
+    "footwear": 37,
+    "opposite_5": 12
+  },
+  "baseline": {
+    "same_type_1": 72,
+    "queries": 96,
+    "returned": 480,
+    "same_type_5": 368,
+    "same_colour_type_1": 26,
+    "same_colour_family_type_1": 30,
+    "closed_queries": 24,
+    "closed_any_sandals": 1,
+    "footwear": 40,
+    "opposite_5": 22
+  },
+  "dino_without_colour_prior": {
+    "same_type_1": 82,
+    "queries": 96,
+    "returned": 480,
+    "same_type_5": 407,
+    "same_colour_type_1": 27,
+    "same_colour_family_type_1": 31,
+    "closed_queries": 24,
+    "closed_any_sandals": 1,
+    "footwear": 40,
+    "opposite_5": 7
+  },
+  "candidate": {
+    "same_type_1": 82,
+    "queries": 96,
+    "returned": 480,
+    "same_type_5": 409,
+    "same_colour_type_1": 32,
+    "same_colour_family_type_1": 36,
+    "closed_queries": 24,
+    "closed_any_sandals": 1,
+    "footwear": 40,
+    "opposite_5": 7
+  }
+}

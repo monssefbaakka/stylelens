@@ -13,6 +13,7 @@ from torch.nn import functional as F
 
 from app.config import Settings
 from stylelens.embeddings import load_embedding_model, make_transform, resolve_device
+from stylelens.visual_profile import VisualProfile
 
 
 @dataclass(frozen=True)
@@ -64,6 +65,9 @@ class EmbeddingModel:
 
     @torch.inference_mode()
     def embed(self, image: Image.Image) -> np.ndarray:
+        if isinstance(self.model, VisualProfile):
+            with self._lock:
+                return self.model.encode_pil([image.convert("RGB")], self.image_size, self.device)[0]
         x = self.transform(image.convert("RGB")).unsqueeze(0).to(self.device)
         with self._lock:
             out = self.model(x)

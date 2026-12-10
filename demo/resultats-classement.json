@@ -1,0 +1,38 @@
+{
+  "gallery": 131,
+  "params": [
+    0.64,
+    0.015,
+    0.01,
+    0.1,
+    false
+  ],
+  "baseline": {
+    "queries": 72,
+    "returned": 360,
+    "same_type_1": 56,
+    "same_type_5": 223,
+    "same_colour_type_1": 18,
+    "footwear": 37,
+    "opposite_5": 33,
+    "footwear_correct_5": 152,
+    "closed_queries": 21,
+    "sandals_in_5": 12,
+    "closed_any_sandals": 9
+  },
+  "type_aware": {
+    "queries": 72,
+    "returned": 360,
+    "same_type_1": 57,
+    "same_type_5": 271,
+    "same_colour_type_1": 18,
+    "confident": 67,
+    "confident_wrong": 4,
+    "footwear": 37,
+    "opposite_5": 17,
+    "footwear_correct_5": 168,
+    "closed_queries": 21,
+    "sandals_in_5": 5,
+    "closed_any_sandals": 1
+  }
+}

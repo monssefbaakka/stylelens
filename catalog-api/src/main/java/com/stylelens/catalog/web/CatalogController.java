@@ -6,6 +6,7 @@ import com.stylelens.catalog.product.CategoryCount;
 import com.stylelens.catalog.product.ProductRepository;
 import com.stylelens.catalog.search.ProductView;
 import com.stylelens.catalog.search.SearchResponse;
+import com.stylelens.catalog.search.SearchFilters;
 import com.stylelens.catalog.search.SearchService;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -39,8 +40,12 @@ public class CatalogController {
     public SearchResponse search(
             @RequestPart("image") MultipartFile image,
             @RequestParam(required = false) String category,
+            @RequestParam(required = false) String colour,
+            @RequestParam(required = false) String articleType,
+            @RequestParam(required = false) String gender,
             @RequestParam(required = false) Integer k) {
-        return search.searchByImage(image, category, k);
+        if (colour == null && articleType == null && gender == null) return search.searchByImage(image, category, k);
+        return search.searchByImageFiltered(image, new SearchFilters(category, colour, articleType, gender), k);
     }
 
     @GetMapping("/products/{id}")
@@ -53,13 +58,22 @@ public class CatalogController {
     public SearchResponse similar(
             @PathVariable long id,
             @RequestParam(required = false) String category,
+            @RequestParam(required = false) String colour,
+            @RequestParam(required = false) String articleType,
+            @RequestParam(required = false) String gender,
             @RequestParam(required = false) Integer k) {
-        return search.similarTo(id, category, k);
+        if (colour == null && articleType == null && gender == null) return search.similarTo(id, category, k);
+        return search.similarToFiltered(id, new SearchFilters(category, colour, articleType, gender), k);
     }
 
     @GetMapping("/categories")
     public List<CategoryCount> categories() {
         return search.categories();
+    }
+
+    @GetMapping("/filters")
+    public Map<String, List<String>> filters() {
+        return products.facets();
     }
 
     /** Catalogue chargé (taille, modèle des embeddings) et modèle servi par le service IA. */

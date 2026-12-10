@@ -44,8 +44,11 @@ public class SearchService {
     }
 
     public SearchResponse searchByImage(MultipartFile image, String category, Integer k) {
+        return searchByImageFiltered(image, new SearchFilters(category, null, null, null), k);
+    }
+
+    public SearchResponse searchByImageFiltered(MultipartFile image, SearchFilters filters, Integer k) {
         int limit = resolveK(k);
-        String cat = normalize(category);
         if (image == null || image.isEmpty()) {
             throw new BadRequestException("Image manquante (champ multipart « image »)");
         }
@@ -61,22 +64,46 @@ public class SearchService {
         double embeddingMs = millis(t0);
 
         long t1 = System.nanoTime();
-        List<ScoredProduct> hits = products.findSimilar(Vectors.toLiteral(embedding.embedding()), cat, null, limit);
-        double searchMs = millis(t1);
-        return new SearchResponse(items(hits), new SearchResponse.Query(cat, limit, null),
-                new SearchResponse.Timings(round(embeddingMs), round(searchMs), round(millis(t0))));
+        return matches(Vectors.toLiteral(embedding.embedding()), filters, limit, null, null,
+                embedding.colourFamily(), "stylelens_dino_v2".equals(embedding.model()), round(embeddingMs), t0, t1);
     }
 
-    /** Articles ressemblant à un produit du catalogue : son embedding est déjà en base, pas d'appel au service IA. */
+    /** Articles similaires à un produit du catalogue : son embedding est déjà en base. */
     public SearchResponse similarTo(long productId, String category, Integer k) {
+        return similarToFiltered(productId, new SearchFilters(category, null, null, null), k);
+    }
+
+    public SearchResponse similarToFiltered(long productId, SearchFilters filters, Integer k) {
         int limit = resolveK(k);
-        String cat = normalize(category);
         long t0 = System.nanoTime();
         String vector = products.findEmbedding(productId).orElseThrow(() -> new ProductNotFoundException(productId));
-        List<ScoredProduct> hits = products.findSimilar(vector, cat, productId, limit);
-        double ms = round(millis(t0));
-        return new SearchResponse(items(hits), new SearchResponse.Query(cat, limit, productId),
-                new SearchResponse.Timings(null, ms, ms));
+        Product origin = products.findById(productId).orElseThrow(() -> new ProductNotFoundException(productId));
+        Product known = origin;
+        if ((filters.category() != null && !filters.category().equals(origin.masterCategory()))
+                || (filters.articleType() != null && !filters.articleType().equals(origin.articleType()))) {
+            known = null;
+        }
+        return matches(vector, filters, limit, productId, known, ColourFamilies.ofLabel(origin.baseColour()), false, null, t0, t0);
+    }
+
+    private SearchResponse matches(String vector, SearchFilters filters, int limit, Long id, Product known,
+                                   String guessed, boolean colourPrior, Double embeddingMs, long start, long searchStart) {
+        if (guessed != null && !ColourFamilies.names().contains(guessed)) guessed = null;
+        String colour = "auto".equals(filters.colour()) ? guessed : filters.colour();
+        boolean needsColour = "auto".equals(filters.colour()) && colour == null;
+        List<ScoredProduct> hits = List.of();
+        if (!needsColour) {
+            List<String> labels = ColourFamilies.labels(colour == null ? "" : colour);
+            List<ScoredProduct> candidates = labels.isEmpty() && filters.articleType() == null && filters.gender() == null
+                    ? products.findSimilar(vector, filters.category(), id, TypeAwareRanking.CANDIDATES)
+                    : products.findSimilar(vector, filters.category(), id, TypeAwareRanking.CANDIDATES,
+                            labels, filters.articleType(), filters.gender());
+            hits = TypeAwareRanking.rank(candidates, limit, known, colourPrior && colour == null ? guessed : null);
+        }
+        return new SearchResponse(items(hits),
+                new SearchResponse.Query(filters.category(), limit, id, colour, guessed, needsColour,
+                        filters.articleType(), filters.gender()),
+                new SearchResponse.Timings(embeddingMs, round(millis(searchStart)), round(millis(start))));
     }
 
     public ProductView product(long id) {
@@ -128,10 +155,6 @@ public class SearchService {
                         e.model(), e.fineTuned(), model, fineTuned);
             }
         }
-    }
-
-    private static String normalize(String category) {
-        return category == null || category.isBlank() ? null : category.trim();
     }
 
     private static byte[] bytes(MultipartFile file) {

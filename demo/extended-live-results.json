@@ -1,0 +1,19 @@
+{
+  "functional_api_pass": 11,
+  "cases": [
+    "deployed model and catalogue",
+    "black trainer first, no sandals or flip-flops in its top 5",
+    "green kurta first",
+    "automatic colour, exact type and department combine",
+    "manual correction overrides detected black",
+    "uncertain colour asks instead of silently returning unfiltered results",
+    "conflicting filters return empty instead of broadening",
+    "similar products exclude the reference and keep its known colour",
+    "invalid colour is a validation error",
+    "damaged JPEG is rejected",
+    "unsupported media type is rejected"
+  ],
+  "api_parity_cases": 60,
+  "exact_top5_matches": 60,
+  "mismatches": []
+}

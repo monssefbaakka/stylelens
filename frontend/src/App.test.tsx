@@ -73,9 +73,9 @@ describe('App', () => {
     const user = userEvent.setup()
     render(<App />)
     await user.upload(screen.getByTestId('file-input'), photo())
-    const grid = await screen.findByRole('list', { name: 'Articles similaires' })
+    await screen.findByRole('list', { name: 'Articles similaires' })
 
-    await user.click(within(within(grid).getAllByRole('listitem')[0]).getByRole('button', { name: 'Articles similaires' }))
+    await user.click(screen.getByRole('button', { name: 'C’est le bon style' }))
 
     expect(await screen.findByText(/Similaires à/)).toHaveTextContent('White Sneaker')
     expect(await screen.findByRole('heading', { name: /Red Tee/ })).toBeInTheDocument()
@@ -101,5 +101,76 @@ describe('App', () => {
     await user.upload(screen.getByTestId('file-input'), photo())
 
     expect(await screen.findByRole('alert')).toHaveTextContent('Service IA injoignable')
+  })
+})
+
+describe('First match refinement', () => {
+  const shirt: SearchItem = { ...tee, id: 24, name: 'Yellow Shirt', articleType: 'Shirts', baseColour: 'Yellow' }
+
+  beforeEach(() => {
+    const fallback = fetchMock.getMockImplementation() as (input: RequestInfo | URL) => Promise<Response>
+    fetchMock.mockImplementation((input: RequestInfo | URL) => {
+      const url = new URL(String(input), 'http://localhost')
+      const colour = url.searchParams.get('colour')
+      if (url.pathname === '/api/filters') return json({ articleTypes: ['Shirts', 'Tshirts'], genders: ['Women'] })
+      if (url.pathname === '/api/products/24/similar') return json(searchResponse([shirt], 24))
+      if (url.pathname === '/api/search') {
+        const result = searchResponse(url.searchParams.get('articleType') === 'Shirts' ? [shirt] : [tee])
+        if (colour) result.query.colourFamily = colour === 'auto' ? 'yellow' : colour
+        return json(result)
+      }
+      return fallback(input)
+    })
+  })
+
+  it('corrects the first result type with the same image and keeps the colour and rayon', async () => {
+    const user = userEvent.setup()
+    render(<App />)
+    const image = photo()
+    await user.upload(screen.getByTestId('file-input'), image)
+    await screen.findByText('Premier résultat : T-shirts')
+    await user.click(screen.getByRole('checkbox', { name: 'Même couleur' }))
+    await screen.findByText(/détectée automatiquement/)
+    await user.click(screen.getByText('Type d’article et rayon'))
+    await user.selectOptions(screen.getByRole('combobox', { name: 'Rayon' }), 'Women')
+    await user.click(await screen.findByRole('button', { name: 'Mauvais type' }))
+    const picker = screen.getByRole('combobox', { name: 'Type attendu' })
+    expect(picker).toHaveFocus()
+    expect(within(picker).queryByRole('option', { name: 'T-shirts' })).not.toBeInTheDocument()
+    await user.selectOptions(picker, 'Shirts')
+    await user.click(screen.getByRole('button', { name: 'Appliquer le type' }))
+    expect(await screen.findByText('Premier résultat : Chemises')).toBeInTheDocument()
+    expect(screen.getByAltText('Votre image')).toHaveAttribute('src', 'blob:preview')
+    expect(screen.getByRole('combobox', { name: 'Type d’article' })).toHaveValue('Shirts')
+    const corrected = fetchMock.mock.calls.find(([url]) => url === '/api/search?k=12&colour=auto&articleType=Shirts&gender=Women')
+    expect(corrected?.[1].body.get('image')).toBe(image)
+  })
+
+  it.each([['auto', 'yellow'], ['green', 'green']])('keeps the chosen colour when following the right style (%s)', async (choice, expected) => {
+    const user = userEvent.setup()
+    render(<App />)
+    await user.upload(screen.getByTestId('file-input'), photo())
+    await screen.findByText('Premier résultat : T-shirts')
+    await user.click(screen.getByRole('checkbox', { name: 'Même couleur' }))
+    if (choice !== 'auto') await user.selectOptions(screen.getByRole('combobox', { name: 'Couleur recherchée' }), choice)
+    await user.click(await screen.findByRole('button', { name: 'Mauvais type' }))
+    await user.selectOptions(screen.getByRole('combobox', { name: 'Type attendu' }), 'Shirts')
+    await user.click(screen.getByRole('button', { name: 'Appliquer le type' }))
+    await user.click(await screen.findByRole('button', { name: 'C’est le bon style' }))
+    expect(await screen.findByText(/Similaires à/)).toHaveTextContent('Yellow Shirt')
+    expect(screen.getByRole('combobox', { name: 'Couleur recherchée' })).toHaveValue(expected)
+    expect(fetchMock.mock.calls.some(([url]) => url === `/api/products/24/similar?k=12&colour=${expected}&articleType=Shirts`)).toBe(true)
+  })
+
+  it('closes the picker with Escape without running another search', async () => {
+    const user = userEvent.setup()
+    render(<App />)
+    await user.upload(screen.getByTestId('file-input'), photo())
+    const button = await screen.findByRole('button', { name: 'Mauvais type' })
+    await user.click(button)
+    await user.keyboard('{Escape}')
+    expect(button).toHaveFocus()
+    expect(screen.queryByRole('combobox', { name: 'Type attendu' })).not.toBeInTheDocument()
+    expect(fetchMock.mock.calls.filter(([url]) => String(url).startsWith('/api/search'))).toHaveLength(1)
   })
 })

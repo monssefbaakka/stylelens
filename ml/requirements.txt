@@ -11,3 +11,5 @@ pgvector>=0.3
 # Deep learning (build CUDA sur Colab/Kaggle, build CPU en local)
 torch>=2.5
 torchvision>=0.20
+
+transformers==4.51.3

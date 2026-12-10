@@ -2,7 +2,6 @@
 
 <!-- Quoi et pourquoi, en 2-3 phrases. -->
 
-**Phase :** <!-- P0 … P9 -->
 **Ticket / issue :** <!-- #123, ou « aucun » -->
 
 ## Modifications
@@ -44,4 +43,4 @@
 - [ ] Le code suit les conventions du dépôt (`.editorconfig`)
 - [ ] Aucun secret, jeu de données ou poids de modèle n'est commité
 - [ ] La documentation (README, `docs/`) est à jour
-- [ ] La feuille de route du README est à jour si une phase avance
+- [ ] Les limites et les résultats mesurés sont documentés si le classement change

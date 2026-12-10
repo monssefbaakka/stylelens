@@ -53,6 +53,7 @@ class Backbone:
 
 
 BACKBONES: dict[str, Backbone] = {
+    "resnet18": Backbone(models.resnet18, models.ResNet18_Weights.IMAGENET1K_V1, "fc", 512),
     "resnet50": Backbone(models.resnet50, models.ResNet50_Weights.IMAGENET1K_V2, "fc", 2048),
     "efficientnet_b0": Backbone(models.efficientnet_b0, models.EfficientNet_B0_Weights.IMAGENET1K_V1, "classifier", 1280),
     "mobilenet_v3_large": Backbone(models.mobilenet_v3_large, models.MobileNet_V3_Large_Weights.IMAGENET1K_V2, "classifier", 960),
@@ -119,6 +120,21 @@ def load_embedding_model(
         }
         return model, info
     model_name = model_name or "resnet50"
+    from stylelens.visual_profile import PROFILE_NAME, VisualProfile
+    from stylelens.dino_profile import NAME as DINO_NAME, DINO_SIZE, DinoProfile
+    if model_name == DINO_NAME:
+        if not pretrained:
+            raise ValueError("DINOv2 requires pretrained weights for this profile")
+        return DinoProfile().eval(), {
+            "model": DINO_NAME, "fine_tuned": False, "checkpoint": None, "weights": "facebook/dinov2-small",
+            "image_size": DINO_SIZE, "preprocessing": "DINOv2 168px + weighted colour histogram",
+        }
+    if model_name == PROFILE_NAME:
+        return VisualProfile(pretrained).eval(), {
+            "model": PROFILE_NAME, "fine_tuned": False, "checkpoint": None,
+            "weights": "ImageNet" if pretrained else None,
+            "preprocessing": "weighted visual profile v1",
+        }
     info = {
         "model": model_name,
         "fine_tuned": False,
@@ -192,6 +208,18 @@ def extract(
     """Embeddings normalisés L2, une ligne par image, dans l'ordre de ``paths``."""
     device = resolve_device(device) if not isinstance(device, torch.device) else device
     model = model.eval().to(device)
+    if not paths:
+        return np.zeros((0, 0), dtype=np.float32)
+    from stylelens.visual_profile import VisualProfile
+    if isinstance(model, VisualProfile):
+        blocks = []
+        for start in range(0, len(paths), batch_size):
+            images = []
+            for path in paths[start:start + batch_size]:
+                with Image.open(path) as source:
+                    images.append(source.convert("RGB"))
+            blocks.append(model.encode_pil(images, image_size, device))
+        return np.concatenate(blocks)
     loader = DataLoader(
         ImageListDataset(paths, make_transform(image_size)),
         batch_size=batch_size,
@@ -260,7 +288,7 @@ def build_index(
         "dim": int(embeddings.shape[1]),
         "n_images": int(len(embeddings)),
         "image_size": image_size,
-        "preprocessing": "pad-to-square (blanc) + resize + normalisation ImageNet",
+        "preprocessing": info.get("preprocessing", "pad-to-square (blanc) + resize + normalisation ImageNet"),
         "normalized": "l2",
         "device": str(dev),
         "extraction_seconds": round(elapsed, 2),
@@ -276,7 +304,7 @@ def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--catalog", type=Path, default=Path("data/processed/catalog.csv"))
     parser.add_argument("--data-dir", type=Path, default=Path("data/fashion-product-images-small"))
-    parser.add_argument("--model", choices=sorted(BACKBONES), help="défaut : resnet50, ou le backbone du checkpoint")
+    parser.add_argument("--model", choices=[*sorted(BACKBONES), "stylelens_visual_v1", "stylelens_dino_v2"], help="défaut : resnet50, ou le backbone du checkpoint")
     parser.add_argument("--checkpoint", type=Path, help="modèle fine-tuné (stylelens.train), ex. models/resnet50-ft/model.pt")
     parser.add_argument("--out", type=Path, help="défaut : data/embeddings/<model>, ou <dossier du checkpoint>")
     parser.add_argument("--image-size", type=int, help="défaut : 224, ou la taille d'entraînement du checkpoint")

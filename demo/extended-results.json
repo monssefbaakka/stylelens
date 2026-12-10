@@ -1,0 +1,254 @@
+{
+  "gallery": 986,
+  "query_count": 600,
+  "counts": {
+    "previous": {
+      "queries": 600,
+      "same_type_at_1": 461,
+      "same_type_colour_at_1": 191,
+      "same_type_in_top5": 2301,
+      "closed_shoe_queries": 150,
+      "closed_queries_with_open_in_top5": 8
+    },
+    "current": {
+      "queries": 600,
+      "same_type_at_1": 502,
+      "same_type_colour_at_1": 214,
+      "same_type_in_top5": 2537,
+      "closed_shoe_queries": 150,
+      "closed_queries_with_open_in_top5": 1
+    }
+  },
+  "per_type": {
+    "Tshirts": {
+      "previous": {
+        "queries": 50,
+        "same_type_at_1": 38,
+        "same_type_colour_at_1": 11,
+        "same_type_in_top5": 192,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      },
+      "current": {
+        "queries": 50,
+        "same_type_at_1": 39,
+        "same_type_colour_at_1": 16,
+        "same_type_in_top5": 188,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      }
+    },
+    "Shirts": {
+      "previous": {
+        "queries": 50,
+        "same_type_at_1": 32,
+        "same_type_colour_at_1": 10,
+        "same_type_in_top5": 163,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      },
+      "current": {
+        "queries": 50,
+        "same_type_at_1": 42,
+        "same_type_colour_at_1": 11,
+        "same_type_in_top5": 214,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      }
+    },
+    "Tops": {
+      "previous": {
+        "queries": 50,
+        "same_type_at_1": 26,
+        "same_type_colour_at_1": 11,
+        "same_type_in_top5": 144,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      },
+      "current": {
+        "queries": 50,
+        "same_type_at_1": 37,
+        "same_type_colour_at_1": 12,
+        "same_type_in_top5": 199,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      }
+    },
+    "Kurtas": {
+      "previous": {
+        "queries": 50,
+        "same_type_at_1": 34,
+        "same_type_colour_at_1": 4,
+        "same_type_in_top5": 173,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      },
+      "current": {
+        "queries": 50,
+        "same_type_at_1": 44,
+        "same_type_colour_at_1": 5,
+        "same_type_in_top5": 227,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      }
+    },
+    "Jeans": {
+      "previous": {
+        "queries": 50,
+        "same_type_at_1": 49,
+        "same_type_colour_at_1": 32,
+        "same_type_in_top5": 243,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      },
+      "current": {
+        "queries": 50,
+        "same_type_at_1": 50,
+        "same_type_colour_at_1": 33,
+        "same_type_in_top5": 248,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      }
+    },
+    "Watches": {
+      "previous": {
+        "queries": 50,
+        "same_type_at_1": 49,
+        "same_type_colour_at_1": 19,
+        "same_type_in_top5": 245,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      },
+      "current": {
+        "queries": 50,
+        "same_type_at_1": 50,
+        "same_type_colour_at_1": 18,
+        "same_type_in_top5": 250,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      }
+    },
+    "Handbags": {
+      "previous": {
+        "queries": 50,
+        "same_type_at_1": 46,
+        "same_type_colour_at_1": 8,
+        "same_type_in_top5": 226,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      },
+      "current": {
+        "queries": 50,
+        "same_type_at_1": 48,
+        "same_type_colour_at_1": 9,
+        "same_type_in_top5": 238,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      }
+    },
+    "Casual Shoes": {
+      "previous": {
+        "queries": 50,
+        "same_type_at_1": 32,
+        "same_type_colour_at_1": 12,
+        "same_type_in_top5": 133,
+        "closed_shoe_queries": 50,
+        "closed_queries_with_open_in_top5": 6
+      },
+      "current": {
+        "queries": 50,
+        "same_type_at_1": 27,
+        "same_type_colour_at_1": 7,
+        "same_type_in_top5": 129,
+        "closed_shoe_queries": 50,
+        "closed_queries_with_open_in_top5": 1
+      }
+    },
+    "Sports Shoes": {
+      "previous": {
+        "queries": 50,
+        "same_type_at_1": 34,
+        "same_type_colour_at_1": 21,
+        "same_type_in_top5": 166,
+        "closed_shoe_queries": 50,
+        "closed_queries_with_open_in_top5": 2
+      },
+      "current": {
+        "queries": 50,
+        "same_type_at_1": 36,
+        "same_type_colour_at_1": 30,
+        "same_type_in_top5": 199,
+        "closed_shoe_queries": 50,
+        "closed_queries_with_open_in_top5": 0
+      }
+    },
+    "Formal Shoes": {
+      "previous": {
+        "queries": 50,
+        "same_type_at_1": 50,
+        "same_type_colour_at_1": 42,
+        "same_type_in_top5": 250,
+        "closed_shoe_queries": 50,
+        "closed_queries_with_open_in_top5": 0
+      },
+      "current": {
+        "queries": 50,
+        "same_type_at_1": 50,
+        "same_type_colour_at_1": 42,
+        "same_type_in_top5": 250,
+        "closed_shoe_queries": 50,
+        "closed_queries_with_open_in_top5": 0
+      }
+    },
+    "Sandals": {
+      "previous": {
+        "queries": 50,
+        "same_type_at_1": 27,
+        "same_type_colour_at_1": 7,
+        "same_type_in_top5": 137,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      },
+      "current": {
+        "queries": 50,
+        "same_type_at_1": 34,
+        "same_type_colour_at_1": 12,
+        "same_type_in_top5": 172,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      }
+    },
+    "Flip Flops": {
+      "previous": {
+        "queries": 50,
+        "same_type_at_1": 44,
+        "same_type_colour_at_1": 14,
+        "same_type_in_top5": 229,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      },
+      "current": {
+        "queries": 50,
+        "same_type_at_1": 45,
+        "same_type_colour_at_1": 19,
+        "same_type_in_top5": 223,
+        "closed_shoe_queries": 0,
+        "closed_queries_with_open_in_top5": 0
+      }
+    }
+  },
+  "cpu_batch_embedding_seconds": {
+    "previous": 15.39,
+    "current": 19.87
+  },
+  "delta_pp_95_percent_paired_bootstrap": {
+    "same_type_at_1": [
+      3.33,
+      10.17
+    ],
+    "same_type_and_colour_at_1": [
+      0.17,
+      7.5
+    ]
+  }
+}

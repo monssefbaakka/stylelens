@@ -1,5 +1,5 @@
 import type { SearchItem } from '../api'
-import { categoryLabel, formatScore } from '../labels'
+import { articleLabel, formatScore } from '../labels'
 
 interface Props {
   items: SearchItem[]
@@ -29,6 +29,7 @@ export function ResultsGrid({ items, loading, placeholders, onSimilar }: Props) 
       {items.map((item, rank) => (
         <li key={item.id} className="card">
           <div className="card__media">
+            <span className="card__rank" aria-hidden="true">{String(rank + 1).padStart(2, '0')}</span>
             <img
               src={item.imageUrl}
               alt={item.name}
@@ -45,13 +46,12 @@ export function ResultsGrid({ items, loading, placeholders, onSimilar }: Props) 
               {item.name}
             </h3>
             <p className="card__meta">
-              {item.articleType}
-              {item.baseColour && ` · ${item.baseColour}`}
-              {` · ${categoryLabel(item.masterCategory)}`}
+              <span className="card__type">{articleLabel(item.articleType)}</span>
+              {item.baseColour && <span>{item.baseColour}</span>}
             </p>
-            <button type="button" className="card__action" onClick={() => onSimilar(item)}>
+            {rank > 0 && <button type="button" className="card__action" onClick={() => onSimilar(item)}>
               Articles similaires
-            </button>
+            </button>}
           </div>
         </li>
       ))}

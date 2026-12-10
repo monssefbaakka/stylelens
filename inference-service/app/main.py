@@ -15,6 +15,7 @@ from fastapi.concurrency import run_in_threadpool
 from pydantic import BaseModel
 
 from app.config import Settings
+from app.colour import dominant_colour
 from app.images import InvalidImageError, decode_image
 from app.model import EmbeddingModel
 
@@ -37,6 +38,7 @@ class Embedding(BaseModel):
     model: str
     fine_tuned: bool
     elapsed_ms: float
+    colour_family: str | None = None
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
@@ -84,8 +86,10 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             raise HTTPException(400, str(e)) from e
         vector = await run_in_threadpool(model.embed, image)
         info = model.info
+        colour = await run_in_threadpool(dominant_colour, image)
         return Embedding(embedding=vector.tolist(), dim=len(vector), model=info.model,
-                         fine_tuned=info.fine_tuned, elapsed_ms=round(1000 * (time.perf_counter() - t0), 2))
+                         fine_tuned=info.fine_tuned, elapsed_ms=round(1000 * (time.perf_counter() - t0), 2),
+                         colour_family=colour)
 
     return app
 

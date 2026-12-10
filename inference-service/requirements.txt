@@ -6,3 +6,6 @@ python-multipart>=0.0.12
 numpy>=2.0
 pandas>=2.2
 pillow>=11.0
+
+# DINOv2 variant: pinned to the inference implementation used for the benchmark.
+transformers==4.51.3

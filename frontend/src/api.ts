@@ -18,7 +18,7 @@ export interface SearchItem extends Product {
 
 export interface SearchResponse {
   results: SearchItem[]
-  query: { category: string | null; k: number; productId: number | null }
+  query: { category: string | null; k: number; productId: number | null; colourFamily?: string | null; inferredColour?: string | null; needsColour?: boolean; articleType?: string | null; gender?: string | null }
   timings: { embeddingMs: number | null; searchMs: number; totalMs: number }
 }
 
@@ -27,7 +27,15 @@ export interface Category {
   count: number
 }
 
+export interface CatalogueFacets {
+  articleTypes: string[]
+  genders: string[]
+}
+
 export interface SearchOptions {
+  colour?: string | null
+  articleType?: string | null
+  gender?: string | null
   category?: string | null
   k?: number
 }
@@ -59,6 +67,9 @@ function queryString(options: SearchOptions): string {
   const params = new URLSearchParams()
   if (options.category) params.set('category', options.category)
   if (options.k) params.set('k', String(options.k))
+  if (options.colour) params.set('colour', options.colour)
+  if (options.articleType) params.set('articleType', options.articleType)
+  if (options.gender) params.set('gender', options.gender)
   const qs = params.toString()
   return qs ? `?${qs}` : ''
 }
@@ -96,4 +107,8 @@ export function searchSimilar(productId: number, options: SearchOptions = {}, si
 
 export function getCategories(signal?: AbortSignal) {
   return request<Category[]>('/api/categories', { signal })
+}
+
+export function getFacets(signal?: AbortSignal) {
+  return request<CatalogueFacets>('/api/filters', { signal })
 }

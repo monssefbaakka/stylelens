@@ -1,0 +1,553 @@
+{
+  "total": 68,
+  "top1_same_as_offline": 68,
+  "top5_same_as_offline": 68,
+  "correct_type": 59,
+  "rows": [
+    {
+      "query": "25224",
+      "type": "Backpacks",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 208.44
+    },
+    {
+      "query": "40760",
+      "type": "Backpacks",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 173.79
+    },
+    {
+      "query": "39506",
+      "type": "Backpacks",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 77.02
+    },
+    {
+      "query": "38965",
+      "type": "Backpacks",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 157.94
+    },
+    {
+      "query": "48119",
+      "type": "Belts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 133.19
+    },
+    {
+      "query": "8918",
+      "type": "Belts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 119.8
+    },
+    {
+      "query": "7646",
+      "type": "Belts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 146.98
+    },
+    {
+      "query": "14176",
+      "type": "Belts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 146.64
+    },
+    {
+      "query": "4135",
+      "type": "Casual Shoes",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": false,
+      "elapsed_ms": 150.09
+    },
+    {
+      "query": "42132",
+      "type": "Casual Shoes",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 152.2
+    },
+    {
+      "query": "46102",
+      "type": "Casual Shoes",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 155.83
+    },
+    {
+      "query": "27258",
+      "type": "Casual Shoes",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": false,
+      "elapsed_ms": 149.6
+    },
+    {
+      "query": "5008",
+      "type": "Dresses",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 150.97
+    },
+    {
+      "query": "4983",
+      "type": "Dresses",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 152.86
+    },
+    {
+      "query": "43627",
+      "type": "Dresses",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": false,
+      "elapsed_ms": 143.75
+    },
+    {
+      "query": "59996",
+      "type": "Dresses",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 134.78
+    },
+    {
+      "query": "36308",
+      "type": "Flip Flops",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 206.91
+    },
+    {
+      "query": "33642",
+      "type": "Flip Flops",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 198.71
+    },
+    {
+      "query": "46111",
+      "type": "Flip Flops",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 140.28
+    },
+    {
+      "query": "34514",
+      "type": "Flip Flops",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 146.22
+    },
+    {
+      "query": "7237",
+      "type": "Formal Shoes",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": false,
+      "elapsed_ms": 118.4
+    },
+    {
+      "query": "4180",
+      "type": "Formal Shoes",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 119.82
+    },
+    {
+      "query": "17764",
+      "type": "Formal Shoes",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 138.12
+    },
+    {
+      "query": "4181",
+      "type": "Formal Shoes",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 148.05
+    },
+    {
+      "query": "21969",
+      "type": "Handbags",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 132.76
+    },
+    {
+      "query": "10198",
+      "type": "Handbags",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 133.84
+    },
+    {
+      "query": "5874",
+      "type": "Handbags",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 149.42
+    },
+    {
+      "query": "27667",
+      "type": "Handbags",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 147.27
+    },
+    {
+      "query": "5771",
+      "type": "Jeans",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 141.59
+    },
+    {
+      "query": "48499",
+      "type": "Jeans",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 136.72
+    },
+    {
+      "query": "56829",
+      "type": "Jeans",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 133.65
+    },
+    {
+      "query": "57077",
+      "type": "Jeans",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 132.44
+    },
+    {
+      "query": "23211",
+      "type": "Kurtas",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 135.55
+    },
+    {
+      "query": "36503",
+      "type": "Kurtas",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 143.24
+    },
+    {
+      "query": "7421",
+      "type": "Kurtas",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 154.28
+    },
+    {
+      "query": "30870",
+      "type": "Kurtas",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 126.59
+    },
+    {
+      "query": "22689",
+      "type": "Sandals",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 131.34
+    },
+    {
+      "query": "3583",
+      "type": "Sandals",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": false,
+      "elapsed_ms": 132.54
+    },
+    {
+      "query": "6350",
+      "type": "Sandals",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 129.55
+    },
+    {
+      "query": "44443",
+      "type": "Sandals",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 160.15
+    },
+    {
+      "query": "33243",
+      "type": "Shirts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 163.47
+    },
+    {
+      "query": "13872",
+      "type": "Shirts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 146.13
+    },
+    {
+      "query": "16409",
+      "type": "Shirts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 125.62
+    },
+    {
+      "query": "5976",
+      "type": "Shirts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 120.53
+    },
+    {
+      "query": "8087",
+      "type": "Sports Shoes",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 132.82
+    },
+    {
+      "query": "12708",
+      "type": "Sports Shoes",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 159.92
+    },
+    {
+      "query": "10122",
+      "type": "Sports Shoes",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 174.64
+    },
+    {
+      "query": "17982",
+      "type": "Sports Shoes",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 147.55
+    },
+    {
+      "query": "8639",
+      "type": "Sunglasses",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 130.33
+    },
+    {
+      "query": "21319",
+      "type": "Sunglasses",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 126.47
+    },
+    {
+      "query": "23776",
+      "type": "Sunglasses",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 138.64
+    },
+    {
+      "query": "51677",
+      "type": "Sunglasses",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 136.62
+    },
+    {
+      "query": "20198",
+      "type": "Sweatshirts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 130.76
+    },
+    {
+      "query": "14987",
+      "type": "Sweatshirts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 118.04
+    },
+    {
+      "query": "20214",
+      "type": "Sweatshirts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": false,
+      "elapsed_ms": 130.23
+    },
+    {
+      "query": "15317",
+      "type": "Sweatshirts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 126.7
+    },
+    {
+      "query": "52156",
+      "type": "Tops",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": false,
+      "elapsed_ms": 118.83
+    },
+    {
+      "query": "8475",
+      "type": "Tops",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": false,
+      "elapsed_ms": 122.48
+    },
+    {
+      "query": "18893",
+      "type": "Tops",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 129.04
+    },
+    {
+      "query": "19924",
+      "type": "Tops",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 127.0
+    },
+    {
+      "query": "3927",
+      "type": "Tshirts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 130.32
+    },
+    {
+      "query": "16645",
+      "type": "Tshirts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 137.96
+    },
+    {
+      "query": "14059",
+      "type": "Tshirts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 130.28
+    },
+    {
+      "query": "16900",
+      "type": "Tshirts",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 130.11
+    },
+    {
+      "query": "19258",
+      "type": "Watches",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": false,
+      "elapsed_ms": 137.36
+    },
+    {
+      "query": "38052",
+      "type": "Watches",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 137.0
+    },
+    {
+      "query": "36900",
+      "type": "Watches",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 129.44
+    },
+    {
+      "query": "43194",
+      "type": "Watches",
+      "top1_same_as_offline": true,
+      "top5_same_as_offline": true,
+      "correct_type": true,
+      "elapsed_ms": 126.46
+    }
+  ],
+  "yellow_shirts_returned": 11
+}

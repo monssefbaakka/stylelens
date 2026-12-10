@@ -5,6 +5,7 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
@@ -43,8 +44,14 @@ public class ProductRepository {
      */
     @Transactional(readOnly = true)
     public List<ScoredProduct> findSimilar(String vector, String category, Long excludeId, int k) {
+        return findSimilar(vector, category, excludeId, k, List.of(), null, null);
+    }
+
+    @Transactional(readOnly = true)
+    public List<ScoredProduct> findSimilar(String vector, String category, Long excludeId, int k,
+                                           List<String> colourLabels, String articleType, String gender) {
         setLocal("hnsw.ef_search", Integer.toString(efSearch));
-        if (category != null) {
+        if (category != null || !colourLabels.isEmpty() || articleType != null || gender != null) {
             setLocal("hnsw.iterative_scan", "relaxed_order");
         }
 
@@ -54,6 +61,18 @@ public class ProductRepository {
         if (category != null) {
             where.add("master_category = ?");
             params.add(category);
+        }
+        if (!colourLabels.isEmpty()) {
+            where.add("lower(btrim(base_colour)) IN (" + String.join(", ", Collections.nCopies(colourLabels.size(), "?")) + ")");
+            params.addAll(colourLabels);
+        }
+        if (articleType != null) {
+            where.add("article_type = ?");
+            params.add(articleType);
+        }
+        if (gender != null) {
+            where.add("gender = ?");
+            params.add(gender);
         }
         if (excludeId != null) {
             where.add("id <> ?");
@@ -89,6 +108,14 @@ public class ProductRepository {
         return jdbc.sql("SELECT master_category, count(*) AS n FROM products GROUP BY master_category ORDER BY n DESC, master_category")
                 .query((rs, n) -> new CategoryCount(rs.getString(1), rs.getLong(2)))
                 .list();
+    }
+
+    public Map<String, List<String>> facets() {
+        List<String> types = jdbc.sql("SELECT DISTINCT article_type FROM products WHERE article_type <> '' ORDER BY article_type")
+                .query(String.class).list();
+        List<String> genders = jdbc.sql("SELECT DISTINCT gender FROM products WHERE gender IS NOT NULL AND gender <> '' ORDER BY gender")
+                .query(String.class).list();
+        return Map.of("articleTypes", types, "genders", genders);
     }
 
     public long count() {

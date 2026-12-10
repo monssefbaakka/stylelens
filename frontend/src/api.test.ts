@@ -66,3 +66,26 @@ describe('searchByImage', () => {
     await expect(searchSimilar(3, {}, controller.signal)).rejects.toBe(abort)
   })
 })
+
+describe('combined catalogue filters', () => {
+  it('sends automatic colour, exact type, and department at the same time', async () => {
+    const mock = vi.spyOn(globalThis, 'fetch').mockResolvedValue(jsonResponse({ results: [] }))
+    await searchByImage(new File(['img'], 'trainer.jpg', { type: 'image/jpeg' }),
+      { category: 'Footwear', colour: 'auto', articleType: 'Sports Shoes', gender: 'Women', k: 12 })
+    const [url] = mock.mock.calls[0]
+    const query = new URL(String(url), 'https://stylelens.test').searchParams
+    expect(Object.fromEntries(query)).toEqual({
+      category: 'Footwear', colour: 'auto', articleType: 'Sports Shoes', gender: 'Women', k: '12',
+    })
+  })
+
+  it('sends a manual override without retaining automatic colour', async () => {
+    const mock = vi.spyOn(globalThis, 'fetch').mockResolvedValue(jsonResponse({ results: [] }))
+    await searchSimilar(8103, { colour: 'blue', articleType: 'Sports Shoes' })
+    const [url] = mock.mock.calls[0]
+    const request = new URL(String(url), 'https://stylelens.test')
+    expect(request.pathname).toBe('/api/products/8103/similar')
+    expect(request.searchParams.getAll('colour')).toEqual(['blue'])
+    expect(request.searchParams.get('articleType')).toBe('Sports Shoes')
+  })
+})

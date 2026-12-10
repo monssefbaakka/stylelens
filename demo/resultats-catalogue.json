@@ -1,0 +1,35 @@
+{
+  "catalogue_previous": 131,
+  "catalogue_expanded": 986,
+  "queries": 72,
+  "previous": {
+    "queries": 72,
+    "returned": 360,
+    "same_type_1": 57,
+    "same_type_5": 271,
+    "same_colour_type_1": 18,
+    "confident": 67,
+    "confident_wrong": 4,
+    "footwear": 37,
+    "opposite_5": 17,
+    "footwear_correct_5": 168,
+    "closed_queries": 21,
+    "sandals_in_5": 5,
+    "closed_any_sandals": 1
+  },
+  "expanded": {
+    "queries": 72,
+    "returned": 360,
+    "same_type_1": 54,
+    "same_type_5": 283,
+    "same_colour_type_1": 22,
+    "confident": 69,
+    "confident_wrong": 1,
+    "footwear": 37,
+    "opposite_5": 2,
+    "footwear_correct_5": 183,
+    "closed_queries": 21,
+    "sandals_in_5": 0,
+    "closed_any_sandals": 0
+  }
+}

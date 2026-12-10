@@ -1,0 +1,38 @@
+{
+  "total_independent_queries": 52,
+  "gallery_products": 131,
+  "profile": [
+    [
+      "mobile",
+      0.36
+    ],
+    [
+      "res18",
+      0.54
+    ],
+    [
+      "color",
+      0.1
+    ]
+  ],
+  "scores": {
+    "baseline": {
+      "article_type_precision_at_5": 0.6153846153846154,
+      "article_type_top1": 0.6923076923076923,
+      "exact_type_and_colour_precision_at_5": 0.2529411764705882,
+      "exact_type_and_colour_top1": 0.2647058823529412,
+      "colour_eligible_count": 34,
+      "embed_dimension": 960,
+      "feature_seconds": 2.8
+    },
+    "optimized": {
+      "article_type_precision_at_5": 0.6269230769230769,
+      "article_type_top1": 0.6923076923076923,
+      "exact_type_and_colour_precision_at_5": 0.2647058823529412,
+      "exact_type_and_colour_top1": 0.35294117647058826,
+      "colour_eligible_count": 34,
+      "embed_dimension": 1504,
+      "feature_seconds": 6.8
+    }
+  }
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 265" role="img" aria-labelledby="title desc">
+  <title id="title">StyleLens</title>
+  <desc id="desc">Bannière du projet de recherche visuelle de mode, avec une loupe reliant une photo à des résultats de catalogue.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#b6e9d1" opacity=".10"/>
+    </pattern>
+    <linearGradient id="ground">
+      <stop stop-color="#102d25"/><stop offset="1" stop-color="#20483c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="265" rx="25" fill="url(#ground)"/>
+  <rect x="562" y="12" width="500" height="241" rx="18" fill="url(#grid)"/>
+  <path d="M55 49h20" stroke="#bceacb" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text x="87" y="54" fill="#c1ead7" font-size="14" font-weight="700" letter-spacing="2.8">DEEP LEARNING / PROJET ACADÉMIQUE</text>
+    <text x="50" y="133" fill="#fff" font-size="74" font-weight="760" letter-spacing="-4">StyleLens</text>
+    <text x="56" y="170" fill="#e0f2e7" font-size="24">Recherche visuelle de produits de mode</text>
+    <text x="57" y="219" fill="#9dddbb" font-size="16" font-weight="650" letter-spacing="1">DINOv2   /   SPRING BOOT   /   PGVECTOR</text>
+  </g>
+  <g fill="#173a31" stroke="#88b7a2" stroke-width="2">
+    <rect x="621" y="58" width="130" height="149" rx="15"/>
+    <rect x="889" y="43" width="124" height="80" rx="13"/>
+    <rect x="889" y="140" width="124" height="80" rx="13"/>
+  </g>
+  <path d="m669 100 13-8h14l13 8 13 15-12 11-9-8v40h-24v-40l-9 8-12-11z" fill="#b9eccd"/>
+  <path d="M748 132h27m75 0 15-49h24m-39 49 15 48h24" stroke="#8cc9aa" stroke-width="2" fill="none" stroke-dasharray="5 6"/>
+  <circle cx="811" cy="123" r="26" fill="#1b4538" stroke="#d6f4e2" stroke-width="4"/>
+  <path d="m830 142 16 16" stroke="#d6f4e2" stroke-width="6" stroke-linecap="round"/>
+  <path d="M914 69h25v27h-25zM951 72h38m-38 10h28m-28 10h19M914 166h25v27h-25zM951 169h38m-38 10h28m-28 10h19" stroke="#b0dbbf" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

@@ -1,0 +1,1502 @@
+[
+  {
+    "query": {
+      "id": "43065",
+      "gender": "Men",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Tshirts",
+      "baseColour": "Grey",
+      "productDisplayName": "Nike Men Grey Striped T-shirt",
+      "group": "nike men striped t shirt",
+      "split": "extended_holdout",
+      "image_path": "holdout/43065.jpg",
+      "sha256": "9f2368a029964881c032d73a4f45b4b2e28196bea4ca0e4a8d63e28f2a6f6fe0",
+      "source_row": "13841",
+      "source_shard": "1",
+      "pixel_sha256": "6360ab2606425fb36a9c862fcfc32e0dc5bc34a2bb608f7118262ab766ee4f14"
+    },
+    "expected_top5": [
+      "38578",
+      "21580",
+      "40947",
+      "7561",
+      "4727"
+    ]
+  },
+  {
+    "query": {
+      "id": "22210",
+      "gender": "Men",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Tshirts",
+      "baseColour": "Brown",
+      "productDisplayName": "Timberland Men Brown Back Logo T-Shirt",
+      "group": "timberland men back logo t shirt",
+      "split": "extended_holdout",
+      "image_path": "holdout/22210.jpg",
+      "sha256": "d52fec7940b467bdff63357f9899eb7ea21afc70d64c099b79883701f53b86d2",
+      "source_row": "9000",
+      "source_shard": "1",
+      "pixel_sha256": "412fcc6213d5ae77caaf5aaae79b4de0a800193ec1b27e386c9601015c5cb4db"
+    },
+    "expected_top5": [
+      "34235",
+      "23871",
+      "33951",
+      "20258",
+      "30341"
+    ]
+  },
+  {
+    "query": {
+      "id": "13771",
+      "gender": "Men",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Tshirts",
+      "baseColour": "Grey",
+      "productDisplayName": "Belmonte Men Printed Grey Tshirts",
+      "group": "belmonte men printed tshirts",
+      "split": "extended_holdout",
+      "image_path": "holdout/13771.jpg",
+      "sha256": "f35f74ca3025e1828257960a6f425098dd3574127dc73a6c3fe6f8921a522e3c",
+      "source_row": "13265",
+      "source_shard": "1",
+      "pixel_sha256": "5ffe281b384a33b528a6d9a3877f1dea915754d76ad6baad69a916f145e4af00"
+    },
+    "expected_top5": [
+      "30341",
+      "19328",
+      "39113",
+      "18865",
+      "19547"
+    ]
+  },
+  {
+    "query": {
+      "id": "5415",
+      "gender": "Girls",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Tshirts",
+      "baseColour": "Red",
+      "productDisplayName": "Ant Kids Girl's Red Little Heart Kidswear",
+      "group": "ant kids girl s little heart kidswear",
+      "split": "extended_holdout",
+      "image_path": "holdout/5415.jpg",
+      "sha256": "e43ec7d78acdb6b1d2fec7ce8d7c3d94071cf90a79f1368543796e7d5ca66c6b",
+      "source_row": "19793",
+      "source_shard": "1",
+      "pixel_sha256": "97be5f8a9c91709c16783f253d765af734b1853e9f73b006d43eb4a082e36628"
+    },
+    "expected_top5": [
+      "23623",
+      "4910",
+      "36213",
+      "13335",
+      "40947"
+    ]
+  },
+  {
+    "query": {
+      "id": "5499",
+      "gender": "Men",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Tshirts",
+      "baseColour": "Black",
+      "productDisplayName": "Mr.Men Men's Mr. Happy Black T-shirt",
+      "group": "mr men men s mr happy t shirt",
+      "split": "extended_holdout",
+      "image_path": "holdout/5499.jpg",
+      "sha256": "11c1026f43e31cf5887f33f253938820fe6559eaa74c6ba6ccfc8cb439785127",
+      "source_row": "1374",
+      "source_shard": "1",
+      "pixel_sha256": "7bf3dadd404db635ed49f5ea7e485b964f7fc8d1862cf0abff80cbef1ea8f390"
+    },
+    "expected_top5": [
+      "4374",
+      "4222",
+      "2845",
+      "31588",
+      "30550"
+    ]
+  },
+  {
+    "query": {
+      "id": "10480",
+      "gender": "Men",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Shirts",
+      "baseColour": "Yellow",
+      "productDisplayName": "Flying Machine Men SS Yellow Shirts",
+      "group": "flying machine men ss shirts",
+      "split": "extended_holdout",
+      "image_path": "holdout/10480.jpg",
+      "sha256": "5a2050f01b3ca2c14f77c0ea79c6f30b4352254b744fdd4fbaf20054f5010853",
+      "source_row": "21325",
+      "source_shard": "1",
+      "pixel_sha256": "67d5b96a03cca9972ac88524004e9295248929b4425035e2543aba18a8369ab6"
+    },
+    "expected_top5": [
+      "7955",
+      "23871",
+      "20156",
+      "39067",
+      "34235"
+    ]
+  },
+  {
+    "query": {
+      "id": "9590",
+      "gender": "Men",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Shirts",
+      "baseColour": "White",
+      "productDisplayName": "Indigo Nation Men cotton White Shirts",
+      "group": "indigo nation men cotton shirts",
+      "split": "extended_holdout",
+      "image_path": "holdout/9590.jpg",
+      "sha256": "0507854a991e06b2afd42453de2eb2260170bde0f5d946b05ac31fdd03bc0e02",
+      "source_row": "11317",
+      "source_shard": "1",
+      "pixel_sha256": "d297c0f0ba80acd172ec3d701211a5aec30ec1c7112473f22fef0f592836628e"
+    },
+    "expected_top5": [
+      "9465",
+      "12230",
+      "9633",
+      "9452",
+      "22395"
+    ]
+  },
+  {
+    "query": {
+      "id": "12030",
+      "gender": "Men",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Shirts",
+      "baseColour": "White",
+      "productDisplayName": "Mark Taylor Men White Red Striped Shirt",
+      "group": "mark taylor men red striped shirt",
+      "split": "extended_holdout",
+      "image_path": "holdout/12030.jpg",
+      "sha256": "205c206ce139e0a14690470589c7abbf6a8fe9c6fd7fbed1b27d37812c02a66a",
+      "source_row": "12598",
+      "source_shard": "1",
+      "pixel_sha256": "4a7f07523c7c161a0453034abb2e4e57d5c42a0d3db1a9d618b69065aa938907"
+    },
+    "expected_top5": [
+      "9633",
+      "11143",
+      "26792",
+      "12230",
+      "9465"
+    ]
+  },
+  {
+    "query": {
+      "id": "37948",
+      "gender": "Women",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Shirts",
+      "baseColour": "Blue",
+      "productDisplayName": "Mineral Women Blue Floral Print Shirt",
+      "group": "mineral women floral print shirt",
+      "split": "extended_holdout",
+      "image_path": "holdout/37948.jpg",
+      "sha256": "d6aa0580d9e7a3dcedb397e1d0787b583dcb3a81de249f776d955c812e90b5f1",
+      "source_row": "13374",
+      "source_shard": "1",
+      "pixel_sha256": "86b27d1a52c9c0543b573c227c2670e5144665f37df83e8735f9627a6a48152f"
+    },
+    "expected_top5": [
+      "40672",
+      "33554",
+      "57296",
+      "41586",
+      "13486"
+    ]
+  },
+  {
+    "query": {
+      "id": "33250",
+      "gender": "Men",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Shirts",
+      "baseColour": "White",
+      "productDisplayName": "Arrow Men  Green & Blue Check Shirt",
+      "group": "arrow men green blue check shirt",
+      "split": "extended_holdout",
+      "image_path": "holdout/33250.jpg",
+      "sha256": "f899315988b559d5081666d10ed423cfee8f7bfc474ef7319e95a55b45efebcc",
+      "source_row": "21696",
+      "source_shard": "1",
+      "pixel_sha256": "cf43156a438ae9c7c3ceba349eca46902a4d4d15435d7c9abf48a5586443b7fd"
+    },
+    "expected_top5": [
+      "4943",
+      "37222",
+      "12852",
+      "7561",
+      "42419"
+    ]
+  },
+  {
+    "query": {
+      "id": "6311",
+      "gender": "Women",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Tops",
+      "baseColour": "Black",
+      "productDisplayName": "UCB Women Basic Racerback Black Top",
+      "group": "ucb women basic racerback top",
+      "split": "extended_holdout",
+      "image_path": "holdout/6311.jpg",
+      "sha256": "4440d78dabf80c4cd0e912b2bbd0fa84e3d1c314597321020f57ab3552ce7998",
+      "source_row": "13662",
+      "source_shard": "1",
+      "pixel_sha256": "fc7accc42721c8a9f40f8c4a75f4701eb12c858739433ebb3188778154263cae"
+    },
+    "expected_top5": [
+      "5794",
+      "39729",
+      "3962",
+      "5767",
+      "5772"
+    ]
+  },
+  {
+    "query": {
+      "id": "10506",
+      "gender": "Women",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Tops",
+      "baseColour": "Red",
+      "productDisplayName": "Flying Machine Women Fuschia Red Tshirts",
+      "group": "flying machine women fuschia tshirts",
+      "split": "extended_holdout",
+      "image_path": "holdout/10506.jpg",
+      "sha256": "27a20a3d11b49d46d22ffcba42536cb7eb26d23be57b9a765f53189b6156e8f8",
+      "source_row": "11895",
+      "source_shard": "1",
+      "pixel_sha256": "a918d333a8a7b6f4f30b3f906a898f26ce782b5f0a3e54eb5a9f3a9967e0613b"
+    },
+    "expected_top5": [
+      "36239",
+      "39729",
+      "32597",
+      "2947",
+      "21422"
+    ]
+  },
+  {
+    "query": {
+      "id": "19659",
+      "gender": "Women",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Tops",
+      "baseColour": "Olive",
+      "productDisplayName": "United Colors of Benetton Women Striped Olive Top",
+      "group": "united colors of benetton women striped top",
+      "split": "extended_holdout",
+      "image_path": "holdout/19659.jpg",
+      "sha256": "932cb5c1b9c41cac55ae00cc68fc34d2562ed1892b8fe5408c83bbc4b46d0992",
+      "source_row": "10510",
+      "source_shard": "1",
+      "pixel_sha256": "7b5e8caf21d406c3c22898243e01bfe7e0fad51c4d02d4dfee000f391002b907"
+    },
+    "expected_top5": [
+      "1609",
+      "20378",
+      "18578",
+      "11385",
+      "19005"
+    ]
+  },
+  {
+    "query": {
+      "id": "7428",
+      "gender": "Women",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Tops",
+      "baseColour": "Red",
+      "productDisplayName": "W Women V Neck Kaftan Sleeve Red Top",
+      "group": "w women v neck kaftan sleeve top",
+      "split": "extended_holdout",
+      "image_path": "holdout/7428.jpg",
+      "sha256": "0ac4146f77f5ea7d465382b6b28c8efbb97178fedacf23a53924e88d8c0f664e",
+      "source_row": "10799",
+      "source_shard": "1",
+      "pixel_sha256": "35e9eef859f1f559ad8fbf8e0b6fffda8274e5b1e11e34b53f6391e30cc7eac0"
+    },
+    "expected_top5": [
+      "47026",
+      "7412",
+      "22018",
+      "11804",
+      "58676"
+    ]
+  },
+  {
+    "query": {
+      "id": "6198",
+      "gender": "Women",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Tops",
+      "baseColour": "Black",
+      "productDisplayName": "UCB Women Basic Spaghetti Black Top",
+      "group": "ucb women basic spaghetti top",
+      "split": "extended_holdout",
+      "image_path": "holdout/6198.jpg",
+      "sha256": "a11d150afdb78470a7e86711636451e5548af029776168b886cb9a398138be95",
+      "source_row": "7351",
+      "source_shard": "1",
+      "pixel_sha256": "026fcfde9c0b16cbf9ea434ce2470b190aff6c9c2436bb3c585184deb6201c42"
+    },
+    "expected_top5": [
+      "5794",
+      "39729",
+      "58514",
+      "21422",
+      "7001"
+    ]
+  },
+  {
+    "query": {
+      "id": "36832",
+      "gender": "Women",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Kurtas",
+      "baseColour": "Green",
+      "productDisplayName": "Vishudh Women Green White & Green Kurta",
+      "group": "vishudh women white kurta",
+      "split": "extended_holdout",
+      "image_path": "holdout/36832.jpg",
+      "sha256": "c5da06a0b7635c8fab3cffa802ed850fa8514f248c59629739bf2e123326078f",
+      "source_row": "14465",
+      "source_shard": "1",
+      "pixel_sha256": "85d3da8786031c702e7a7b5449dc8d7fe41ec8ba2a8009ff6b603b8cc6194ee1"
+    },
+    "expected_top5": [
+      "58676",
+      "54681",
+      "39178",
+      "27283",
+      "23225"
+    ]
+  },
+  {
+    "query": {
+      "id": "28689",
+      "gender": "Women",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Kurtas",
+      "baseColour": "Black",
+      "productDisplayName": "W Women Black Tunic",
+      "group": "w women tunic",
+      "split": "extended_holdout",
+      "image_path": "holdout/28689.jpg",
+      "sha256": "082c5b600c2481505a7f1d67e5a3d0f5124e8b79c28b397d790853cee407eb79",
+      "source_row": "20445",
+      "source_shard": "1",
+      "pixel_sha256": "7e8e30af418678cd23d00a71348f1f72b3dd6bbe1fec035f1775ea69f2e71c52"
+    },
+    "expected_top5": [
+      "59974",
+      "48469",
+      "59972",
+      "26934",
+      "59994"
+    ]
+  },
+  {
+    "query": {
+      "id": "12783",
+      "gender": "Women",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Kurtas",
+      "baseColour": "Red",
+      "productDisplayName": "Mother Earth Women Aug Bagru Red Kurtas",
+      "group": "mother earth women aug bagru kurtas",
+      "split": "extended_holdout",
+      "image_path": "holdout/12783.jpg",
+      "sha256": "4bce7b8395864d8bd3286e8291969580be513d203e0f5ece7cab1f60ea89271a",
+      "source_row": "18231",
+      "source_shard": "1",
+      "pixel_sha256": "ad4ab1ac2bd03b9e08e849c627a4f0fb3b1ece5abdc267d57c1d199c8fde8bf6"
+    },
+    "expected_top5": [
+      "18262",
+      "42536",
+      "47010",
+      "58676",
+      "47026"
+    ]
+  },
+  {
+    "query": {
+      "id": "12099",
+      "gender": "Women",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Kurtas",
+      "baseColour": "Pink",
+      "productDisplayName": "W Women Printed Red White Kurtas",
+      "group": "w women printed red white kurtas",
+      "split": "extended_holdout",
+      "image_path": "holdout/12099.jpg",
+      "sha256": "58c8df3af7a47ff10bcb3fc9caff7518e82bf2f883343bca6b262cff8207cdbc",
+      "source_row": "11377",
+      "source_shard": "1",
+      "pixel_sha256": "b38cf989538a5345946e99e241cf3c39deb703bb55f4159f49513bbd185e5cfd"
+    },
+    "expected_top5": [
+      "15832",
+      "18290",
+      "23225",
+      "52107",
+      "20099"
+    ]
+  },
+  {
+    "query": {
+      "id": "47025",
+      "gender": "Women",
+      "masterCategory": "Apparel",
+      "subCategory": "Topwear",
+      "articleType": "Kurtas",
+      "baseColour": "Red",
+      "productDisplayName": "Shree Women Red & Black Kurta",
+      "group": "shree women black kurta",
+      "split": "extended_holdout",
+      "image_path": "holdout/47025.jpg",
+      "sha256": "7fb675c186468bb9b8af3a52bdb1dc7fa01fe40568d308caa2c42d8a5c52e276",
+      "source_row": "9093",
+      "source_shard": "1",
+      "pixel_sha256": "5c8db2de56672494c9ead9395895f4e89221b66ac47efa6a97d26edc3519fa9b"
+    },
+    "expected_top5": [
+      "58682",
+      "11804",
+      "27283",
+      "47026",
+      "20099"
+    ]
+  },
+  {
+    "query": {
+      "id": "4977",
+      "gender": "Men",
+      "masterCategory": "Apparel",
+      "subCategory": "Bottomwear",
+      "articleType": "Jeans",
+      "baseColour": "Blue",
+      "productDisplayName": "Gini and Jony Boy's Kang Jeans Infant Kidswear",
+      "group": "gini and jony boy s kang jeans infant kidswear",
+      "split": "extended_holdout",
+      "image_path": "holdout/4977.jpg",
+      "sha256": "11eab837274018e4e96a4421aeacbde7478ab060e5c265613b72162ab6a649c8",
+      "source_row": "4586",
+      "source_shard": "1",
+      "pixel_sha256": "820500761d6bcfe54ae0758f9cb2332fd1e9bebbd35ac6f0c3bb5f1e2716e9e7"
+    },
+    "expected_top5": [
+      "31111",
+      "40924",
+      "38501",
+      "33279",
+      "9189"
+    ]
+  },
+  {
+    "query": {
+      "id": "44584",
+      "gender": "Men",
+      "masterCategory": "Apparel",
+      "subCategory": "Bottomwear",
+      "articleType": "Jeans",
+      "baseColour": "Blue",
+      "productDisplayName": "Lee Men Blue Brushed Jeans",
+      "group": "lee men brushed jeans",
+      "split": "extended_holdout",
+      "image_path": "holdout/44584.jpg",
+      "sha256": "86c653d43f60febb0eb7a1ff87f320c66ebf847b10718d56f23ac074bcd72bcd",
+      "source_row": "3848",
+      "source_shard": "1",
+      "pixel_sha256": "f080d82c5539ac0468b502945b0e039a227db3db36dba5a7a9817aee1a279201"
+    },
+    "expected_top5": [
+      "44580",
+      "48387",
+      "44587",
+      "44586",
+      "29178"
+    ]
+  },
+  {
+    "query": {
+      "id": "14125",
+      "gender": "Men",
+      "masterCategory": "Apparel",
+      "subCategory": "Bottomwear",
+      "articleType": "Jeans",
+      "baseColour": "Blue",
+      "productDisplayName": "Flying Machine Men Washed Blue Jeans",
+      "group": "flying machine men washed jeans",
+      "split": "extended_holdout",
+      "image_path": "holdout/14125.jpg",
+      "sha256": "a5e3e35ebbc4a09f3a5ac0256be808d145c5d408eabe83ff33d1e53891204c28",
+      "source_row": "6044",
+      "source_shard": "1",
+      "pixel_sha256": "c6f27a10474cee2126054b4529fd3d1b0b779d07e597fca131f78dcc78c9b6a2"
+    },
+    "expected_top5": [
+      "12758",
+      "11349",
+      "18185",
+      "44586",
+      "20913"
+    ]
+  },
+  {
+    "query": {
+      "id": "52528",
+      "gender": "Women",
+      "masterCategory": "Apparel",
+      "subCategory": "Bottomwear",
+      "articleType": "Jeans",
+      "baseColour": "Grey",
+      "productDisplayName": "Pepe Jeans Women Black Jeans",
+      "group": "pepe jeans women black jeans",
+      "split": "extended_holdout",
+      "image_path": "holdout/52528.jpg",
+      "sha256": "ed42088101ae31fae896017e62e18b24f38f7781876a4afe081acc0ac5b8163f",
+      "source_row": "13137",
+      "source_shard": "1",
+      "pixel_sha256": "536bd726657d0853b98c85ec88e7e583a04d67966328339be2aebb16cf781c19"
+    },
+    "expected_top5": [
+      "50949",
+      "26992",
+      "41348",
+      "51354",
+      "26993"
+    ]
+  },
+  {
+    "query": {
+      "id": "10488",
+      "gender": "Men",
+      "masterCategory": "Apparel",
+      "subCategory": "Bottomwear",
+      "articleType": "Jeans",
+      "baseColour": "Blue",
+      "productDisplayName": "Flying Machine Blue Jeans",
+      "group": "flying machine jeans",
+      "split": "extended_holdout",
+      "image_path": "holdout/10488.jpg",
+      "sha256": "824ed6670c71d432af85a6e23b5106fec1cf933a12d924a20a97f86ebcc66e33",
+      "source_row": "18328",
+      "source_shard": "1",
+      "pixel_sha256": "89358c291554c96cc105b4d5ddb1addf72342dc0e31de17dd1a6a52f61e92b10"
+    },
+    "expected_top5": [
+      "10438",
+      "15675",
+      "20913",
+      "11349",
+      "44586"
+    ]
+  },
+  {
+    "query": {
+      "id": "33874",
+      "gender": "Men",
+      "masterCategory": "Accessories",
+      "subCategory": "Watches",
+      "articleType": "Watches",
+      "baseColour": "Steel",
+      "productDisplayName": "Citizen Men Steel-Toned Watch AN8010-55A",
+      "group": "citizen men toned watch an8010 55a",
+      "split": "extended_holdout",
+      "image_path": "holdout/33874.jpg",
+      "sha256": "002393fe836d1cf83f58078729bd815a925b6b8d2007ef4e56cde1bc4bbe42d7",
+      "source_row": "3320",
+      "source_shard": "1",
+      "pixel_sha256": "d988e383d9e6da42b715fa83bddf780226e209d20603cccfdfe0fb9ff398bc34"
+    },
+    "expected_top5": [
+      "33871",
+      "58444",
+      "45169",
+      "58456",
+      "37316"
+    ]
+  },
+  {
+    "query": {
+      "id": "49322",
+      "gender": "Men",
+      "masterCategory": "Accessories",
+      "subCategory": "Watches",
+      "articleType": "Watches",
+      "baseColour": "Black",
+      "productDisplayName": "ADIDAS Originals Men Black Dial Watch ADH2651",
+      "group": "adidas originals men dial watch adh2651",
+      "split": "extended_holdout",
+      "image_path": "holdout/49322.jpg",
+      "sha256": "286fce7dd505fae59ec3d6b69c6f6e1ed1fa40e989eb0ac5ac19b241846834b9",
+      "source_row": "6890",
+      "source_shard": "1",
+      "pixel_sha256": "bd1485136d9361225aa4d1562b8166a46e943a3bc9adfd0ef42214681a211f56"
+    },
+    "expected_top5": [
+      "39711",
+      "33871",
+      "45172",
+      "58456",
+      "25605"
+    ]
+  },
+  {
+    "query": {
+      "id": "45136",
+      "gender": "Women",
+      "masterCategory": "Accessories",
+      "subCategory": "Watches",
+      "articleType": "Watches",
+      "baseColour": "White",
+      "productDisplayName": "Casio Enticer Women White Analogue Watch LTP-1242SG-7ADF(A375)",
+      "group": "casio enticer women analogue watch ltp 1242sg 7adf a375",
+      "split": "extended_holdout",
+      "image_path": "holdout/45136.jpg",
+      "sha256": "c0ad4609488fcec3ba1de42e220dd927a7e1fad27655a16b77a3181d3140e32a",
+      "source_row": "15463",
+      "source_shard": "1",
+      "pixel_sha256": "6523eba0a16170c7eea36a45186038d55a2bff70c8621443aa0d9e63f356c2fe"
+    },
+    "expected_top5": [
+      "58444",
+      "45169",
+      "45172",
+      "33871",
+      "32283"
+    ]
+  },
+  {
+    "query": {
+      "id": "45299",
+      "gender": "Women",
+      "masterCategory": "Accessories",
+      "subCategory": "Watches",
+      "articleType": "Watches",
+      "baseColour": "White",
+      "productDisplayName": "CASIO SHEEN Women White Dial Chronograph Analogue Watch SX047",
+      "group": "casio sheen women dial chronograph analogue watch sx047",
+      "split": "extended_holdout",
+      "image_path": "holdout/45299.jpg",
+      "sha256": "7ea7a763bfd3192540da1dc5b35e0e04a10a83857f8d08da85707c2b02491116",
+      "source_row": "2175",
+      "source_shard": "1",
+      "pixel_sha256": "a723ae05e01510cfc6b4ec4f8e0bec444a6f350b0a106b25df045f5756e9cc29"
+    },
+    "expected_top5": [
+      "58444",
+      "45169",
+      "32283",
+      "17419",
+      "46487"
+    ]
+  },
+  {
+    "query": {
+      "id": "10387",
+      "gender": "Men",
+      "masterCategory": "Accessories",
+      "subCategory": "Watches",
+      "articleType": "Watches",
+      "baseColour": "Black",
+      "productDisplayName": "Puma Men Indication  178 Black Watches",
+      "group": "puma men indication 178 watches",
+      "split": "extended_holdout",
+      "image_path": "holdout/10387.jpg",
+      "sha256": "c4d0e4e8b830395bbe050fffa94ba0b652e5002d768251f3fc50c412aa18490d",
+      "source_row": "7857",
+      "source_shard": "1",
+      "pixel_sha256": "c719c8f51fba200dc091a77706dd7bea5a3f51942b27b0c5321972b686484875"
+    },
+    "expected_top5": [
+      "11634",
+      "11483",
+      "45038",
+      "39711",
+      "44977"
+    ]
+  },
+  {
+    "query": {
+      "id": "54831",
+      "gender": "Women",
+      "masterCategory": "Accessories",
+      "subCategory": "Bags",
+      "articleType": "Handbags",
+      "baseColour": "Off White",
+      "productDisplayName": "Ivory Tag Women Off White Tasseled Rose Sling Bag",
+      "group": "ivory tag women tasseled rose sling bag",
+      "split": "extended_holdout",
+      "image_path": "holdout/54831.jpg",
+      "sha256": "be05fe03ed18028495a6e3daf88c061f7a706fe456779ae179a0976241562361",
+      "source_row": "6978",
+      "source_shard": "1",
+      "pixel_sha256": "d9bd5b43b9b016b51f5ceccc598286569f88fc5982e8b996b22516db5478f600"
+    },
+    "expected_top5": [
+      "38456",
+      "21510",
+      "36536",
+      "37417",
+      "58928"
+    ]
+  },
+  {
+    "query": {
+      "id": "35917",
+      "gender": "Women",
+      "masterCategory": "Accessories",
+      "subCategory": "Bags",
+      "articleType": "Handbags",
+      "baseColour": "Red",
+      "productDisplayName": "Peperone Women Red Handbag",
+      "group": "peperone women handbag",
+      "split": "extended_holdout",
+      "image_path": "holdout/35917.jpg",
+      "sha256": "2bda3ce28271d4f586d037230fdfa1a2a120350413b0b76b18232d5ec4bfc5d9",
+      "source_row": "1491",
+      "source_shard": "1",
+      "pixel_sha256": "b9f86d8aa5af47caa5c6536118e42e7bcf322a4623affcb563f566931e86f186"
+    },
+    "expected_top5": [
+      "20491",
+      "10250",
+      "58177",
+      "36051",
+      "37419"
+    ]
+  },
+  {
+    "query": {
+      "id": "20926",
+      "gender": "Women",
+      "masterCategory": "Accessories",
+      "subCategory": "Bags",
+      "articleType": "Handbags",
+      "baseColour": "Navy Blue",
+      "productDisplayName": "Fastrack Women Polyester Navy Blue HandBag",
+      "group": "fastrack women polyester handbag",
+      "split": "extended_holdout",
+      "image_path": "holdout/20926.jpg",
+      "sha256": "470a80824164052495974a531799cc94bc8f4d670b51c2ad6850be16c60c1e6c",
+      "source_row": "5756",
+      "source_shard": "1",
+      "pixel_sha256": "09dac577825bc7585c82162ace5b86a13d1980281d2424f96e28ffa77cf7e6c0"
+    },
+    "expected_top5": [
+      "5299",
+      "38456",
+      "8244",
+      "38451",
+      "15274"
+    ]
+  },
+  {
+    "query": {
+      "id": "21488",
+      "gender": "Women",
+      "masterCategory": "Accessories",
+      "subCategory": "Bags",
+      "articleType": "Handbags",
+      "baseColour": "Maroon",
+      "productDisplayName": "Kiara Women Steel Design Maroon Handbag",
+      "group": "kiara women steel design handbag",
+      "split": "extended_holdout",
+      "image_path": "holdout/21488.jpg",
+      "sha256": "3ce2f6ff3ac3158185dd810cb9757ffc99ae1984ea4eb68b1f84fcf5b9dd8034",
+      "source_row": "12778",
+      "source_shard": "1",
+      "pixel_sha256": "bd8532d96c7c917c2d8db3c14e2e007dfc5784db8b440d77b74c58e1c73279a7"
+    },
+    "expected_top5": [
+      "21521",
+      "42935",
+      "21971",
+      "50188",
+      "25013"
+    ]
+  },
+  {
+    "query": {
+      "id": "22660",
+      "gender": "Unisex",
+      "masterCategory": "Accessories",
+      "subCategory": "Bags",
+      "articleType": "Handbags",
+      "baseColour": "Blue",
+      "productDisplayName": "Wildcraft Unisex Gear for Life Blue Printed Sling Bag",
+      "group": "wildcraft unisex gear for life printed sling bag",
+      "split": "extended_holdout",
+      "image_path": "holdout/22660.jpg",
+      "sha256": "e5c834600ff4fe1e63081a70eea2650ec23e9af59e574c232d48c80134fb364d",
+      "source_row": "13306",
+      "source_shard": "1",
+      "pixel_sha256": "302905996464369ffeb0847541c1e00f4d8ff78bbc3c31dfea7175e7c7ed4502"
+    },
+    "expected_top5": [
+      "22655",
+      "11261",
+      "8322",
+      "5570",
+      "31924"
+    ]
+  },
+  {
+    "query": {
+      "id": "25420",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Casual Shoes",
+      "baseColour": "Black",
+      "productDisplayName": "Nike Men Lite Force Black & White Shoes",
+      "group": "nike men lite force white shoes",
+      "split": "extended_holdout",
+      "image_path": "holdout/25420.jpg",
+      "sha256": "39b16bdbac6c363c0a498049a01ec078a06a10f7d2ae55dd7a7d6255ddd5bd4b",
+      "source_row": "12239",
+      "source_shard": "1",
+      "pixel_sha256": "b9e0770eebd0d4edc04519d3d4c7286e969b6ff8b87fe3b4c05db0656d5500ad"
+    },
+    "expected_top5": [
+      "3798",
+      "32950",
+      "5897",
+      "22705",
+      "39986"
+    ]
+  },
+  {
+    "query": {
+      "id": "33829",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Casual Shoes",
+      "baseColour": "Black",
+      "productDisplayName": "Puma Men II Biz Black Shoes",
+      "group": "puma men ii biz shoes",
+      "split": "extended_holdout",
+      "image_path": "holdout/33829.jpg",
+      "sha256": "116c6ac88110f87b6e00e69a4de82f9892aa6235ecd53d0177de9baa8a498d23",
+      "source_row": "4673",
+      "source_shard": "1",
+      "pixel_sha256": "5c85fb50b511fe2639c5f783309fb6043291db6e405bc060b0810340d8409343"
+    },
+    "expected_top5": [
+      "1916",
+      "26623",
+      "28636",
+      "4480",
+      "3219"
+    ]
+  },
+  {
+    "query": {
+      "id": "9198",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Casual Shoes",
+      "baseColour": "Black",
+      "productDisplayName": "Puma Men Faas 500 Black Casual Shoes",
+      "group": "puma men faas 500 casual shoes",
+      "split": "extended_holdout",
+      "image_path": "holdout/9198.jpg",
+      "sha256": "7bfffa5145cd81004945d368ea575cec83bb1e392d8864a6ba7e89825bdd09e3",
+      "source_row": "13303",
+      "source_shard": "1",
+      "pixel_sha256": "fa03ccd48fd0612f96e43c4e0e8cd324edbc43b38b29b35606ce4d26de19d215"
+    },
+    "expected_top5": [
+      "1916",
+      "8085",
+      "10117",
+      "38662",
+      "44948"
+    ]
+  },
+  {
+    "query": {
+      "id": "5692",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Casual Shoes",
+      "baseColour": "Black",
+      "productDisplayName": "Skechers Men Seguae-Deposit Black Taupe Shoe",
+      "group": "skechers men seguae deposit taupe shoe",
+      "split": "extended_holdout",
+      "image_path": "holdout/5692.jpg",
+      "sha256": "2b7ff98521c2c60dc441e8080824d15ec8c9c5baef1ab4a567bb332f5bc7477b",
+      "source_row": "3292",
+      "source_shard": "1",
+      "pixel_sha256": "e058c51f4154b8b49d7028e05f56c655ba0f89a28cee07e11bdde59103599880"
+    },
+    "expected_top5": [
+      "6505",
+      "22138",
+      "4179",
+      "7391",
+      "22136"
+    ]
+  },
+  {
+    "query": {
+      "id": "32497",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Casual Shoes",
+      "baseColour": "Grey",
+      "productDisplayName": "Converse Men CT AS 17 NYC Grey Shoes",
+      "group": "converse men ct as 17 nyc shoes",
+      "split": "extended_holdout",
+      "image_path": "holdout/32497.jpg",
+      "sha256": "afb2ebbf1a7372c2129a4251558d58b9c175ab426c73be001da7250a4b41749f",
+      "source_row": "12241",
+      "source_shard": "1",
+      "pixel_sha256": "b6dd7f5c120187b708f42dd442536d8e774ee9a0b973f5e5bca04d980b54bed0"
+    },
+    "expected_top5": [
+      "24188",
+      "5897",
+      "3798",
+      "17759",
+      "46332"
+    ]
+  },
+  {
+    "query": {
+      "id": "6624",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Sports Shoes",
+      "baseColour": "White",
+      "productDisplayName": "ADIDAS Men's Canon Dialect White Blue Shoe",
+      "group": "adidas men s canon dialect blue shoe",
+      "split": "extended_holdout",
+      "image_path": "holdout/6624.jpg",
+      "sha256": "76273cdcd7b5a47b0ed94910f89290ab757684a015b123898647f65d09d12e43",
+      "source_row": "4322",
+      "source_shard": "1",
+      "pixel_sha256": "170e165c16f57aafd71350dee3130eaf3e7d2bfb0ac8711ab24a9ece2e2fe9da"
+    },
+    "expected_top5": [
+      "15314",
+      "40464",
+      "8085",
+      "5585",
+      "26683"
+    ]
+  },
+  {
+    "query": {
+      "id": "8304",
+      "gender": "Women",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Sports Shoes",
+      "baseColour": "Black",
+      "productDisplayName": "Skechers Women Shape Ups Toner Black Shoe",
+      "group": "skechers women shape ups toner shoe",
+      "split": "extended_holdout",
+      "image_path": "holdout/8304.jpg",
+      "sha256": "175767c3ab385c88f43ddc14ccf91a3ca22268df5e632ed1ffb3675a4e27af8b",
+      "source_row": "20605",
+      "source_shard": "1",
+      "pixel_sha256": "62b1dad7b2b7e8e531b5ac5969897a498d8d3daa35822a9fc7fcc8ba5e517460"
+    },
+    "expected_top5": [
+      "32277",
+      "7816",
+      "9430",
+      "32950",
+      "4480"
+    ]
+  },
+  {
+    "query": {
+      "id": "24410",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Sports Shoes",
+      "baseColour": "White",
+      "productDisplayName": "ADIDAS Men Series Light White Sports Shoes",
+      "group": "adidas men series light sports shoes",
+      "split": "extended_holdout",
+      "image_path": "holdout/24410.jpg",
+      "sha256": "1e7290f6addf46e368c173a90d9d306d6d1f842b69ae516d3b69e0606552c6da",
+      "source_row": "17481",
+      "source_shard": "1",
+      "pixel_sha256": "d859f7495184feb51f43de2d4795325989b2a5b0f272c1221fad7e7d170ffb22"
+    },
+    "expected_top5": [
+      "15287",
+      "3168",
+      "15314",
+      "19862",
+      "35424"
+    ]
+  },
+  {
+    "query": {
+      "id": "10089",
+      "gender": "Women",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Sports Shoes",
+      "baseColour": "Silver",
+      "productDisplayName": "Reebok Women Raceon Silver Sports Shoes",
+      "group": "reebok women raceon sports shoes",
+      "split": "extended_holdout",
+      "image_path": "holdout/10089.jpg",
+      "sha256": "83ba9febbe4fed90de8b6497c367235dfeb9dbcb56687ee7f928cf72002cffe9",
+      "source_row": "16877",
+      "source_shard": "1",
+      "pixel_sha256": "531717d5608f8e92878f22656fa5a8fa95e5e231f1fce9000eeacc5400232617"
+    },
+    "expected_top5": [
+      "8085",
+      "15314",
+      "10117",
+      "5577",
+      "5585"
+    ]
+  },
+  {
+    "query": {
+      "id": "3671",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Sports Shoes",
+      "baseColour": "Silver",
+      "productDisplayName": "Fila Men's Speed Up Royal Silver Shoe",
+      "group": "fila men s speed up royal shoe",
+      "split": "extended_holdout",
+      "image_path": "holdout/3671.jpg",
+      "sha256": "a8f6e7aa4ff17355d7ac54c9af903605a57b53f3fdf6fa44b5805fcd07ef69bc",
+      "source_row": "5872",
+      "source_shard": "1",
+      "pixel_sha256": "a4e3d7fb933da02b5e4649992798f0ba84b80bdaf74c74b101136961b41ced8a"
+    },
+    "expected_top5": [
+      "1541",
+      "3672",
+      "1637",
+      "8085",
+      "15314"
+    ]
+  },
+  {
+    "query": {
+      "id": "44428",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Formal Shoes",
+      "baseColour": "Black",
+      "productDisplayName": "Gliders Men Black Formal Shoes",
+      "group": "gliders men formal shoes",
+      "split": "extended_holdout",
+      "image_path": "holdout/44428.jpg",
+      "sha256": "da31da48df40ed8790462b8e71bf0aa077f135a8581626168213a49bd110549b",
+      "source_row": "12378",
+      "source_shard": "1",
+      "pixel_sha256": "f9d2634508bb9a22af8168c545c115607a3d7432007a36f59300a40c627cbea5"
+    },
+    "expected_top5": [
+      "47199",
+      "22896",
+      "50746",
+      "35483",
+      "33360"
+    ]
+  },
+  {
+    "query": {
+      "id": "2824",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Formal Shoes",
+      "baseColour": "Black",
+      "productDisplayName": "Lee Cooper Men's Formal Leather Slip-On Black Shoe",
+      "group": "lee cooper men s formal leather slip on shoe",
+      "split": "extended_holdout",
+      "image_path": "holdout/2824.jpg",
+      "sha256": "3feb44521a73470070a3d310564d23691bca82ad0e372282b560f45bde4deadc",
+      "source_row": "3322",
+      "source_shard": "1",
+      "pixel_sha256": "0d1d9ceb7fc9747d5e8a7460e294e53c1ca2c03153c04bbc3a1a0839cf849932"
+    },
+    "expected_top5": [
+      "2391",
+      "9715",
+      "50746",
+      "35055",
+      "22896"
+    ]
+  },
+  {
+    "query": {
+      "id": "33695",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Formal Shoes",
+      "baseColour": "Black",
+      "productDisplayName": "Cobblerz Men Black Leather Semi-Formal Shoes",
+      "group": "cobblerz men leather semi formal shoes",
+      "split": "extended_holdout",
+      "image_path": "holdout/33695.jpg",
+      "sha256": "6ab7bbe6914dbff1ef985631551089664b6ad5e791e9bee0926cf347aaccace8",
+      "source_row": "17438",
+      "source_shard": "1",
+      "pixel_sha256": "a51a883e113548bf94e12e4b845e20ede2c923d14a2fb5595b4f347325b79b2c"
+    },
+    "expected_top5": [
+      "22896",
+      "9715",
+      "7881",
+      "35055",
+      "22136"
+    ]
+  },
+  {
+    "query": {
+      "id": "2639",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Formal Shoes",
+      "baseColour": "Brown",
+      "productDisplayName": "Carlton London Men's Formal Brown Shoe",
+      "group": "carlton london men s formal shoe",
+      "split": "extended_holdout",
+      "image_path": "holdout/2639.jpg",
+      "sha256": "316b88cf7648e2060706f0c46f0d16dc04f90ae7e98d2c8459cdc339e16add45",
+      "source_row": "20266",
+      "source_shard": "1",
+      "pixel_sha256": "ae30395f5989cd5324bc8abed2f5d98b44a051ff550e4cca019d397b174120e0"
+    },
+    "expected_top5": [
+      "2391",
+      "9784",
+      "17481",
+      "50746",
+      "35479"
+    ]
+  },
+  {
+    "query": {
+      "id": "33352",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Shoes",
+      "articleType": "Formal Shoes",
+      "baseColour": "Tan",
+      "productDisplayName": "Homme Men Tan Semi Formal Ankle Boots",
+      "group": "homme men semi formal ankle boots",
+      "split": "extended_holdout",
+      "image_path": "holdout/33352.jpg",
+      "sha256": "572b5b41ab7dc3e5f3d4ca5dcaf82fe77e589fa76b5e8344ed560d791c5e4c02",
+      "source_row": "6551",
+      "source_shard": "1",
+      "pixel_sha256": "161e7de8a64cccab7811c1b8203fbb42cbf89b4990ff1fbc4e11464356dab0d2"
+    },
+    "expected_top5": [
+      "9784",
+      "7881",
+      "35055",
+      "7331",
+      "33360"
+    ]
+  },
+  {
+    "query": {
+      "id": "7404",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Sandal",
+      "articleType": "Sandals",
+      "baseColour": "Brown",
+      "productDisplayName": "Red Tape Men Rnm Casual Brown Floater",
+      "group": "red tape men rnm casual floater",
+      "split": "extended_holdout",
+      "image_path": "holdout/7404.jpg",
+      "sha256": "6600b659a39d7f0c13f7cd223bfff83a9082db0d9e71658b8a8dc995d4f7929e",
+      "source_row": "11790",
+      "source_shard": "1",
+      "pixel_sha256": "0d05f136b3854f4dfc623e8199a1503a416fd1a662f209a57f921f5dff157d4a"
+    },
+    "expected_top5": [
+      "15062",
+      "12961",
+      "7256",
+      "47198",
+      "57475"
+    ]
+  },
+  {
+    "query": {
+      "id": "17962",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Sandal",
+      "articleType": "Sandals",
+      "baseColour": "Black",
+      "productDisplayName": "Puma Men Tango Black Slipper",
+      "group": "puma men tango slipper",
+      "split": "extended_holdout",
+      "image_path": "holdout/17962.jpg",
+      "sha256": "8bcf0703c02fdf1af698986af88cc01c98aec61616e749391788d592f506e768",
+      "source_row": "10443",
+      "source_shard": "1",
+      "pixel_sha256": "a40814240a51c08527540935c17da0f380024e35d0cc5d39efa70ff511ccc592"
+    },
+    "expected_top5": [
+      "46106",
+      "30234",
+      "35511",
+      "14339",
+      "17356"
+    ]
+  },
+  {
+    "query": {
+      "id": "6136",
+      "gender": "Unisex",
+      "masterCategory": "Footwear",
+      "subCategory": "Sandal",
+      "articleType": "Sandals",
+      "baseColour": "Brown",
+      "productDisplayName": "Puma Unisex Winch Brown Beige Floater",
+      "group": "puma unisex winch beige floater",
+      "split": "extended_holdout",
+      "image_path": "holdout/6136.jpg",
+      "sha256": "425907929d476b0ce9befaa8de6624001884d03d9c6c1e838cde6dc0ba014212",
+      "source_row": "5704",
+      "source_shard": "1",
+      "pixel_sha256": "8ef9c1f4de085ebf4dc80768ebf60ddbe8406e5b8367d05316bd871276136fba"
+    },
+    "expected_top5": [
+      "50776",
+      "37959",
+      "44940",
+      "15062",
+      "19372"
+    ]
+  },
+  {
+    "query": {
+      "id": "2222",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Sandal",
+      "articleType": "Sandals",
+      "baseColour": "Black",
+      "productDisplayName": "Puma Men Black Sandal",
+      "group": "puma men sandal",
+      "split": "extended_holdout",
+      "image_path": "holdout/2222.jpg",
+      "sha256": "5231afa81f6ff13c1e85f75e91e4ebcbf1d366ed3bbe6bca6a53ec541c18db5c",
+      "source_row": "468",
+      "source_shard": "1",
+      "pixel_sha256": "c3d7e583581bc3aea563a282e6e3cea152a624bc2138e986dbad7d4df869ecef"
+    },
+    "expected_top5": [
+      "19311",
+      "7391",
+      "22154",
+      "1541",
+      "19927"
+    ]
+  },
+  {
+    "query": {
+      "id": "13925",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Sandal",
+      "articleType": "Sandals",
+      "baseColour": "Red",
+      "productDisplayName": "Nike Men Solarsoft Slide Red Slippers",
+      "group": "nike men solarsoft slide slippers",
+      "split": "extended_holdout",
+      "image_path": "holdout/13925.jpg",
+      "sha256": "77b73fe02934b77d733ccb16b76be95d3ca3fadeac0992716ef207788de6cc4e",
+      "source_row": "15606",
+      "source_shard": "1",
+      "pixel_sha256": "9e9a9693165c21d21ae7ebdb8fc875c9d4437292d4668fd2d1f3647ba161fa2f"
+    },
+    "expected_top5": [
+      "3833",
+      "15062",
+      "34120",
+      "6129",
+      "2821"
+    ]
+  },
+  {
+    "query": {
+      "id": "43370",
+      "gender": "Women",
+      "masterCategory": "Footwear",
+      "subCategory": "Flip Flops",
+      "articleType": "Flip Flops",
+      "baseColour": "Black",
+      "productDisplayName": "Reebok Women Black & Green Flip Flops",
+      "group": "reebok women green flip flops",
+      "split": "extended_holdout",
+      "image_path": "holdout/43370.jpg",
+      "sha256": "9109c55ec8bd26df0365b5e503662ae44a2b00f70deb06b379b7fd53007078b5",
+      "source_row": "20397",
+      "source_shard": "1",
+      "pixel_sha256": "d8eab8b1f887bfb268a438fd5ceef95b01e17a2bdc0e10168da037306c50028f"
+    },
+    "expected_top5": [
+      "12825",
+      "43369",
+      "6817",
+      "6187",
+      "46108"
+    ]
+  },
+  {
+    "query": {
+      "id": "6122",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Flip Flops",
+      "articleType": "Flip Flops",
+      "baseColour": "Yellow",
+      "productDisplayName": "Puma Men's Green Yellow Zainali & Azra Flip Flop",
+      "group": "puma men s green zainali azra flip flop",
+      "split": "extended_holdout",
+      "image_path": "holdout/6122.jpg",
+      "sha256": "ac02941239560b14b0ee0ceeeb9c23a95cb6e2767c14ede480beff24f4e03afb",
+      "source_row": "15477",
+      "source_shard": "1",
+      "pixel_sha256": "7044aee854b24c58936f39d9fa8302a83361a312595e9b0dc7885a5133cd652f"
+    },
+    "expected_top5": [
+      "18492",
+      "6180",
+      "10157",
+      "8245",
+      "6817"
+    ]
+  },
+  {
+    "query": {
+      "id": "17030",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Flip Flops",
+      "articleType": "Flip Flops",
+      "baseColour": "Brown",
+      "productDisplayName": "Gas Men Brown Wave Flip Flops",
+      "group": "gas men wave flip flops",
+      "split": "extended_holdout",
+      "image_path": "holdout/17030.jpg",
+      "sha256": "5657473915dfc2283d6876e0a2dc4ce29d3cf9b8667cef261cfb14c9940687ca",
+      "source_row": "18566",
+      "source_shard": "1",
+      "pixel_sha256": "2b82c4c4b738628bb0fc7954a1f9c2a7b03a7862ec5a65257043596890493c2c"
+    },
+    "expected_top5": [
+      "7260",
+      "11851",
+      "33711",
+      "18492",
+      "3998"
+    ]
+  },
+  {
+    "query": {
+      "id": "40757",
+      "gender": "Women",
+      "masterCategory": "Footwear",
+      "subCategory": "Flip Flops",
+      "articleType": "Flip Flops",
+      "baseColour": "Multi",
+      "productDisplayName": "Roxy Women Multi Coloured Flip Flops",
+      "group": "roxy women coloured flip flops",
+      "split": "extended_holdout",
+      "image_path": "holdout/40757.jpg",
+      "sha256": "64d53374efa2d4ddb1bd309ac81c424005c08bcee9345eec7abb9078ded81177",
+      "source_row": "18545",
+      "source_shard": "1",
+      "pixel_sha256": "343c4e82352a7ec406eaac97521f99d60b36b5027ec9a2d1b10504ed33675bbf"
+    },
+    "expected_top5": [
+      "21202",
+      "6180",
+      "8245",
+      "18492",
+      "44724"
+    ]
+  },
+  {
+    "query": {
+      "id": "15394",
+      "gender": "Men",
+      "masterCategory": "Footwear",
+      "subCategory": "Flip Flops",
+      "articleType": "Flip Flops",
+      "baseColour": "White",
+      "productDisplayName": "Fila Men Summer Fun White Flip Flops",
+      "group": "fila men summer fun flip flops",
+      "split": "extended_holdout",
+      "image_path": "holdout/15394.jpg",
+      "sha256": "6628bab9f68b722762c52f5885cef393e385f0bbcbdf2f91f1484da5998d1f83",
+      "source_row": "20140",
+      "source_shard": "1",
+      "pixel_sha256": "b77fb765078e41b0c39aec45bb74f70f9de84978029280b2ada647699889b106"
+    },
+    "expected_top5": [
+      "14340",
+      "3998",
+      "26591",
+      "24632",
+      "21202"
+    ]
+  }
+]
